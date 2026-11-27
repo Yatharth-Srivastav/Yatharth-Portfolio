@@ -1,6 +1,6 @@
 # Yatharth Srivastav · Yatharth’s Playroom
 
-[Explore the interactive portfolio](https://yatharth10-bit.github.io/Yatharth-Portfolio/)
+[Explore the interactive portfolio](https://yatharth-srivastav.github.io/Yatharth-Portfolio/)
 
 ![Yatharth’s Playroom with its illustrated toy shelf and selected projects](docs/portfolio-desktop.webp)
 
